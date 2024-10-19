@@ -5,12 +5,11 @@ import lombok.Builder;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
-@Data
-@Builder
 @NoArgsConstructor
 @AllArgsConstructor
+@Builder
+@Data
 public class EmailRequest {
-    private String to;
-    private String subject;
-    private String body;
+    private String toEmail;
+    private String username;
 }
